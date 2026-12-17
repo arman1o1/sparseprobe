@@ -95,7 +95,7 @@ sparseprobe run \
 Features built into `sparseprobe run`:
 - Supports both **OpenAI Responses API** (`--api-mode responses`, default) with SSE streaming TTFT and **Chat Completions API** (`--api-mode chat`).
 - Built-in **sliding-window TPM pacer** (`--tpm-limit`) and `Retry-After`-aware 429 backoff for multi-million-token API rate limits.
-- **Crash-safe JSONL checkpointing & automatic resume** (re-running skips already completed `(probe_id, reasoning_effort)` pairs).
+- **Crash-safe JSONL checkpointing & automatic resume** (re-running skips already completed `(probe_id, model, reasoning_effort)` triples).
 
 ### 3. Build Markdown Scorecard, Summary JSON, and SVG Heatmap
 
