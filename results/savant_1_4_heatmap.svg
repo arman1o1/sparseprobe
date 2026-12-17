@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="887" height="368" viewBox="0 0 887 368">
+<rect width="100%" height="100%" fill="#0f172a" rx="12"/>
+<text x="24" y="34" fill="#f8fafc" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">SparseProbe: SubQ Savant 1.4 (110.2M Tokens, 128K–4.07M Context)</text>
+<text x="24" y="56" fill="#94a3b8" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="12">Models: subq-savant-1.4  •  Total Tokens: 110,226,830 (110.23M)  •  Pass Rate: 97.7% vs BM25 Recall: 54.4%</text>
+<text x="231" y="82" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="12" font-weight="600">128K</text>
+<text x="343" y="82" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="12" font-weight="600">512K</text>
+<text x="455" y="82" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="12" font-weight="600">1.00M</text>
+<text x="567" y="82" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="12" font-weight="600">2.00M</text>
+<text x="679" y="82" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="12" font-weight="600">3.50M</text>
+<text x="799" y="82" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="12" font-weight="700">BM25 RAG</text>
+<text x="161" y="127" text-anchor="end" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12" font-weight="600">global_audit</text>
+<rect x="179" y="100" width="104" height="46" rx="6" fill="#4d7c0f"/>
+<text x="231" y="128" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">75% (n=4)</text>
+<rect x="291" y="100" width="104" height="46" rx="6" fill="#15803d"/>
+<text x="343" y="128" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">100% (n=4)</text>
+<rect x="403" y="100" width="104" height="46" rx="6" fill="#15803d"/>
+<text x="455" y="128" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">100% (n=6)</text>
+<rect x="515" y="100" width="104" height="46" rx="6" fill="#15803d"/>
+<text x="567" y="128" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">100% (n=4)</text>
+<rect x="627" y="100" width="104" height="46" rx="6" fill="#15803d"/>
+<text x="679" y="128" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">100% (n=3)</text>
+<rect x="745" y="100" width="108" height="46" rx="6" fill="#ca8a04" stroke="#38bdf8" stroke-width="1.5"/>
+<text x="799" y="128" text-anchor="middle" fill="#111827" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">61%</text>
+<text x="161" y="181" text-anchor="end" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12" font-weight="600">state_drift</text>
+<rect x="179" y="154" width="104" height="46" rx="6" fill="#15803d"/>
+<text x="231" y="182" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">100% (n=4)</text>
+<rect x="291" y="154" width="104" height="46" rx="6" fill="#15803d"/>
+<text x="343" y="182" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">100% (n=4)</text>
+<rect x="403" y="154" width="104" height="46" rx="6" fill="#15803d"/>
+<text x="455" y="182" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">100% (n=6)</text>
+<rect x="515" y="154" width="104" height="46" rx="6" fill="#15803d"/>
+<text x="567" y="182" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">100% (n=4)</text>
+<rect x="627" y="154" width="104" height="46" rx="6" fill="#4d7c0f"/>
+<text x="679" y="182" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">67% (n=3)</text>
+<rect x="745" y="154" width="108" height="46" rx="6" fill="#ca8a04" stroke="#38bdf8" stroke-width="1.5"/>
+<text x="799" y="182" text-anchor="middle" fill="#111827" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">64%</text>
+<text x="161" y="235" text-anchor="end" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12" font-weight="600">semantic_link</text>
+<rect x="179" y="208" width="104" height="46" rx="6" fill="#15803d"/>
+<text x="231" y="236" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">100% (n=4)</text>
+<rect x="291" y="208" width="104" height="46" rx="6" fill="#15803d"/>
+<text x="343" y="236" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">100% (n=4)</text>
+<rect x="403" y="208" width="104" height="46" rx="6" fill="#15803d"/>
+<text x="455" y="236" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">100% (n=6)</text>
+<rect x="515" y="208" width="104" height="46" rx="6" fill="#15803d"/>
+<text x="567" y="236" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">100% (n=4)</text>
+<rect x="627" y="208" width="104" height="46" rx="6" fill="#15803d"/>
+<text x="679" y="236" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">100% (n=3)</text>
+<rect x="745" y="208" width="108" height="46" rx="6" fill="#b91c1c" stroke="#38bdf8" stroke-width="1.5"/>
+<text x="799" y="236" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">0%</text>
+<text x="161" y="289" text-anchor="end" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12" font-weight="600">multihop_chain</text>
+<rect x="179" y="262" width="104" height="46" rx="6" fill="#15803d"/>
+<text x="231" y="290" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">100% (n=4)</text>
+<rect x="291" y="262" width="104" height="46" rx="6" fill="#15803d"/>
+<text x="343" y="290" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">100% (n=4)</text>
+<rect x="403" y="262" width="104" height="46" rx="6" fill="#15803d"/>
+<text x="455" y="290" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">100% (n=6)</text>
+<rect x="515" y="262" width="104" height="46" rx="6" fill="#15803d"/>
+<text x="567" y="290" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">100% (n=4)</text>
+<rect x="627" y="262" width="104" height="46" rx="6" fill="#15803d"/>
+<text x="679" y="290" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">100% (n=4)</text>
+<rect x="745" y="262" width="108" height="46" rx="6" fill="#15803d" stroke="#38bdf8" stroke-width="1.5"/>
+<text x="799" y="290" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">91%</text>
+<text x="24" y="350" fill="#64748b" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Generated by sparseprobe – Native Sparse Attention exact pass rate vs. BM25 Top-K chunk recall</text>
+</svg>

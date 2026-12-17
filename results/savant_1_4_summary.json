@@ -1,0 +1,236 @@
+{
+  "models": [
+    "subq-savant-1.4"
+  ],
+  "total_runs": 85,
+  "completed_runs": 85,
+  "error_runs": 0,
+  "tokens": {
+    "input_tokens": 110181615,
+    "cached_tokens": 1269760,
+    "output_tokens": 45215,
+    "reasoning_tokens": 43024,
+    "total_tokens": 110226830
+  },
+  "overall": {
+    "pass_rate": 0.9765,
+    "mean_score": 0.9872,
+    "bm25_recall": 0.5443
+  },
+  "context_lengths": [
+    128000,
+    512000,
+    1000000,
+    2000000,
+    3500000
+  ],
+  "families": [
+    "global_audit",
+    "state_drift",
+    "semantic_link",
+    "multihop_chain"
+  ],
+  "by_length": {
+    "128000": {
+      "count": 16,
+      "pass_rate": 0.9375,
+      "mean_score": 0.9943,
+      "bm25_recall": 0.4382,
+      "median_ttft_s": 3.897,
+      "median_total_s": 6.383,
+      "input_tokens": 2094083
+    },
+    "512000": {
+      "count": 16,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "bm25_recall": 0.6012,
+      "median_ttft_s": 11.534,
+      "median_total_s": 13.504,
+      "input_tokens": 8365020
+    },
+    "1000000": {
+      "count": 24,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "bm25_recall": 0.5486,
+      "median_ttft_s": 22.422,
+      "median_total_s": 25.894,
+      "input_tokens": 24501744
+    },
+    "2000000": {
+      "count": 16,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "bm25_recall": 0.5841,
+      "median_ttft_s": 46.742,
+      "median_total_s": 50.701,
+      "input_tokens": 32665252
+    },
+    "3500000": {
+      "count": 13,
+      "pass_rate": 0.9231,
+      "mean_score": 0.9231,
+      "bm25_recall": 0.5476,
+      "median_ttft_s": 81.564,
+      "median_total_s": 82.701,
+      "input_tokens": 42555516
+    }
+  },
+  "by_family": {
+    "global_audit": {
+      "count": 21,
+      "pass_rate": 0.9524,
+      "mean_score": 0.9957,
+      "bm25_recall": 0.6111
+    },
+    "state_drift": {
+      "count": 21,
+      "pass_rate": 0.9524,
+      "mean_score": 0.9524,
+      "bm25_recall": 0.6394
+    },
+    "semantic_link": {
+      "count": 21,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "bm25_recall": 0.0
+    },
+    "multihop_chain": {
+      "count": 22,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "bm25_recall": 0.9091
+    }
+  },
+  "matrix": {
+    "global_audit": {
+      "128000": {
+        "count": 4,
+        "pass_rate": 0.75,
+        "mean_score": 0.9773
+      },
+      "512000": {
+        "count": 4,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      },
+      "1000000": {
+        "count": 6,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      },
+      "2000000": {
+        "count": 4,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      },
+      "3500000": {
+        "count": 3,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      }
+    },
+    "state_drift": {
+      "128000": {
+        "count": 4,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      },
+      "512000": {
+        "count": 4,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      },
+      "1000000": {
+        "count": 6,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      },
+      "2000000": {
+        "count": 4,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      },
+      "3500000": {
+        "count": 3,
+        "pass_rate": 0.6667,
+        "mean_score": 0.6667
+      }
+    },
+    "semantic_link": {
+      "128000": {
+        "count": 4,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      },
+      "512000": {
+        "count": 4,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      },
+      "1000000": {
+        "count": 6,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      },
+      "2000000": {
+        "count": 4,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      },
+      "3500000": {
+        "count": 3,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      }
+    },
+    "multihop_chain": {
+      "128000": {
+        "count": 4,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      },
+      "512000": {
+        "count": 4,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      },
+      "1000000": {
+        "count": 6,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      },
+      "2000000": {
+        "count": 4,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      },
+      "3500000": {
+        "count": 4,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      }
+    }
+  },
+  "by_effort": {
+    "high": {
+      "count": 13,
+      "pass_rate": 1.0,
+      "mean_score": 1.0,
+      "avg_reasoning_tokens": 448.4,
+      "median_ttft_s": 32.775
+    },
+    "low": {
+      "count": 72,
+      "pass_rate": 0.9722,
+      "mean_score": 0.9848,
+      "avg_reasoning_tokens": 516.6,
+      "median_ttft_s": 18.334
+    }
+  },
+  "failure_modes": {
+    "partial_recall_missed_violations": 1,
+    "empty_response": 1
+  }
+}
